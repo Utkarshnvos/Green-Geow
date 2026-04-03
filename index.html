@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Utkarsh — Career Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ─── NAVIGATION ─────────────────────────────────────────────── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <span class="logo-dot"></span>
+        <span>Utkarsh</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#recommendations">Recommendations</a></li>
+        <li><a href="#dreams">Dreams</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Connect</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ───────────────────────────────────────────────────── -->
+  <section class="hero" id="about">
+    <div class="hero-bg">
+      <div class="hero-orb orb1"></div>
+      <div class="hero-orb orb2"></div>
+      <div class="hero-orb orb3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot pulse"></span>
+        Available for opportunities
+      </div>
+      <div class="hero-avatar">
+        <div class="avatar-ring"></div>
+        <div class="avatar-inner">U</div>
+        <div class="avatar-status"></div>
+      </div>
+      <h1 class="hero-name">Utkarsh</h1>
+      <p class="hero-title">Full-Stack Developer &amp; Tech Innovator</p>
+      <p class="hero-bio">
+        Passionate engineer with a relentless drive to build products that matter. 
+        I blend clean code with creative thinking to craft digital experiences that 
+        leave a lasting impact. From architecting scalable backends to designing 
+        pixel-perfect UIs — I live at the intersection of technology and creativity.
+      </p>
+      <div class="hero-stats">
+        <div class="stat-card">
+          <span class="stat-num" data-target="5">0</span>
+          <span class="stat-label">Years Exp.</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" data-target="40">0</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" data-target="12">0</span>
+          <span class="stat-label">Awards</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" data-target="98">0</span>
+          <span class="stat-label">% Satisfaction</span>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <a href="#experience" class="btn-primary">View My Journey</a>
+        <a href="#contact" class="btn-secondary">Get In Touch</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ─── CAREER GROWTH ──────────────────────────────────────────── -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Career Growth</span>
+        <h2 class="section-title">My Professional Journey</h2>
+        <p class="section-sub">A timeline of growth, learning, and impact across industries.</p>
+      </div>
+
+      <div class="growth-chart">
+        <div class="chart-label">Career Progression</div>
+        <div class="chart-bars">
+          <div class="chart-bar-wrap">
+            <div class="chart-bar" style="--h:30%" data-year="2020"></div>
+            <span>2020</span>
+          </div>
+          <div class="chart-bar-wrap">
+            <div class="chart-bar" style="--h:48%" data-year="2021"></div>
+            <span>2021</span>
+          </div>
+          <div class="chart-bar-wrap">
+            <div class="chart-bar" style="--h:62%" data-year="2022"></div>
+            <span>2022</span>
+          </div>
+          <div class="chart-bar-wrap">
+            <div class="chart-bar" style="--h:78%" data-year="2023"></div>
+            <span>2023</span>
+          </div>
+          <div class="chart-bar-wrap">
+            <div class="chart-bar" style="--h:90%" data-year="2024"></div>
+            <span>2024</span>
+          </div>
+          <div class="chart-bar-wrap">
+            <div class="chart-bar active" style="--h:100%" data-year="2025"></div>
+            <span>2025</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item" data-aos>
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div>
+                <span class="tl-date">2020 — 2021</span>
+                <h3 class="tl-role">Junior Software Developer</h3>
+                <span class="tl-company">TechStart Solutions</span>
+              </div>
+              <span class="tl-badge entry">Entry Level</span>
+            </div>
+            <p class="tl-desc">Kickstarted my career building RESTful APIs and responsive web interfaces. Contributed to 8 client projects, reducing load times by 35% through performance optimizations.</p>
+            <div class="tl-skills">
+              <span>React</span><span>Node.js</span><span>MongoDB</span><span>REST APIs</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos>
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div>
+                <span class="tl-date">2021 — 2022</span>
+                <h3 class="tl-role">Software Developer</h3>
+                <span class="tl-company">InnovateTech Labs</span>
+              </div>
+              <span class="tl-badge mid">Mid Level</span>
+            </div>
+            <p class="tl-desc">Led frontend architecture for a SaaS platform serving 10,000+ users. Mentored 2 junior developers and introduced CI/CD pipelines that cut deployment time by 60%.</p>
+            <div class="tl-skills">
+              <span>TypeScript</span><span>Next.js</span><span>PostgreSQL</span><span>Docker</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos>
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <div>
+                <span class="tl-date">2022 — 2024</span>
+                <h3 class="tl-role">Senior Full-Stack Engineer</h3>
+                <span class="tl-company">CloudNova Systems</span>
+              </div>
+              <span class="tl-badge senior">Senior</span>
+            </div>
+            <p class="tl-desc">Architected microservices infrastructure handling 1M+ daily requests. Spearheaded AI integration features that increased user engagement by 45%. Led a team of 6 engineers.</p>
+            <div class="tl-skills">
+              <span>AWS</span><span>Kubernetes</span><span>GraphQL</span><span>Python</span><span>AI/ML</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos>
+          <div class="timeline-dot active-dot"></div>
+          <div class="timeline-card current">
+            <div class="tl-header">
+              <div>
+                <span class="tl-date">2024 — Present</span>
+                <h3 class="tl-role">Lead Engineer &amp; Tech Architect</h3>
+                <span class="tl-company">FutureBuild Inc.</span>
+              </div>
+              <span class="tl-badge lead">Lead</span>
+            </div>
+            <p class="tl-desc">Driving technical vision for next-gen products. Building AI-powered developer tools used by 50,000+ developers globally. Representing the company at international tech conferences.</p>
+            <div class="tl-skills">
+              <span>System Design</span><span>AI/LLMs</span><span>Rust</span><span>Go</span><span>Leadership</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skills Grid -->
+      <div class="skills-section">
+        <h3 class="skills-title">Technical Arsenal</h3>
+        <div class="skills-grid">
+          <div class="skill-item">
+            <div class="skill-info"><span>React / Next.js</span><span>95%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:95%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>Node.js / Python</span><span>90%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:90%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>Cloud (AWS/GCP)</span><span>85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>System Architecture</span><span>88%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>AI / Machine Learning</span><span>78%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:78%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>DevOps / CI-CD</span><span>82%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:82%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── ACHIEVEMENTS ───────────────────────────────────────────── -->
+  <section class="section dark-section" id="achievements">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Achievements</span>
+        <h2 class="section-title">Milestones &amp; Recognition</h2>
+        <p class="section-sub">Awards, certifications, and moments that define the journey.</p>
+      </div>
+
+      <div class="achievements-grid">
+        <div class="achievement-card gold" data-aos>
+          <div class="ach-icon">🏆</div>
+          <div class="ach-content">
+            <span class="ach-year">2024</span>
+            <h3>Best Innovator Award</h3>
+            <p>Recognized as the top innovator at the National Tech Summit for developing an AI-powered code review tool adopted by 200+ companies.</p>
+          </div>
+          <div class="ach-glow"></div>
+        </div>
+
+        <div class="achievement-card silver" data-aos>
+          <div class="ach-icon">🥇</div>
+          <div class="ach-content">
+            <span class="ach-year">2023</span>
+            <h3>Hackathon Champion</h3>
+            <p>Won 1st place at HackIndia 2023 among 2,000+ participants. Built a real-time disaster response coordination platform in 48 hours.</p>
+          </div>
+          <div class="ach-glow"></div>
+        </div>
+
+        <div class="achievement-card blue" data-aos>
+          <div class="ach-icon">📜</div>
+          <div class="ach-content">
+            <span class="ach-year">2023</span>
+            <h3>AWS Solutions Architect</h3>
+            <p>Achieved AWS Certified Solutions Architect – Professional certification, demonstrating expertise in designing distributed systems on AWS.</p>
+          </div>
+          <div class="ach-glow"></div>
+        </div>
+
+        <div class="achievement-card purple" data-aos>
+          <div class="ach-icon">🚀</div>
+          <div class="ach-content">
+            <span class="ach-year">2022</span>
+            <h3>Product of the Year</h3>
+            <p>Led the team that built the #1 rated developer productivity tool on Product Hunt with 5,000+ upvotes and featured in TechCrunch.</p>
+          </div>
+          <div class="ach-glow"></div>
+        </div>
+
+        <div class="achievement-card green" data-aos>
+          <div class="ach-icon">🎓</div>
+          <div class="ach-content">
+            <span class="ach-year">2021</span>
+            <h3>Google Developer Expert</h3>
+            <p>Recognized as a Google Developer Expert in Web Technologies for contributions to open-source projects and community education.</p>
+          </div>
+          <div class="ach-glow"></div>
+        </div>
+
+        <div class="achievement-card orange" data-aos>
+          <div class="ach-icon">✍️</div>
+          <div class="ach-content">
+            <span class="ach-year">2022</span>
+            <h3>Top Tech Writer</h3>
+            <p>Published 50+ technical articles reaching 500,000+ readers. Featured in Dev.to Top 7 and Medium's Technology publication.</p>
+          </div>
+          <div class="ach-glow"></div>
+        </div>
+      </div>
+
+      <!-- Certifications -->
+      <div class="certs-row">
+        <div class="cert-badge">AWS Certified</div>
+        <div class="cert-badge">Google Cloud</div>
+        <div class="cert-badge">Meta Developer</div>
+        <div class="cert-badge">MongoDB Expert</div>
+        <div class="cert-badge">Kubernetes CKA</div>
+        <div class="cert-badge">GitHub Actions</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── RECOMMENDATIONS ────────────────────────────────────────── -->
+  <section class="section" id="recommendations">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Recommendations</span>
+        <h2 class="section-title">What People Say</h2>
+        <p class="section-sub">Voices from colleagues, mentors, and collaborators.</p>
+      </div>
+
+      <div class="rec-grid">
+        <div class="rec-card featured" data-aos>
+          <div class="rec-quote">"</div>
+          <p class="rec-text">Utkarsh is one of the most talented engineers I've had the privilege of working with. His ability to break down complex problems and deliver elegant solutions is unmatched. He doesn't just write code — he crafts experiences.</p>
+          <div class="rec-author">
+            <div class="rec-avatar" style="background: linear-gradient(135deg, #667eea, #764ba2)">A</div>
+            <div>
+              <strong>Arjun Mehta</strong>
+              <span>CTO, CloudNova Systems</span>
+            </div>
+            <div class="rec-stars">★★★★★</div>
+          </div>
+        </div>
+
+        <div class="rec-card" data-aos>
+          <div class="rec-quote">"</div>
+          <p class="rec-text">Working with Utkarsh transformed our engineering culture. He brought not just technical excellence but also a collaborative spirit that elevated the entire team. A true force multiplier.</p>
+          <div class="rec-author">
+            <div class="rec-avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c)">P</div>
+            <div>
+              <strong>Priya Sharma</strong>
+              <span>VP Engineering, InnovateTech</span>
+            </div>
+            <div class="rec-stars">★★★★★</div>
+          </div>
+        </div>
+
+        <div class="rec-card" data-aos>
+          <div class="rec-quote">"</div>
+          <p class="rec-text">Utkarsh's technical depth combined with his product intuition is rare. He consistently delivered features ahead of schedule while maintaining exceptional code quality. An absolute pleasure to collaborate with.</p>
+          <div class="rec-author">
+            <div class="rec-avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe)">R</div>
+            <div>
+              <strong>Rahul Verma</strong>
+              <span>Product Lead, FutureBuild</span>
+            </div>
+            <div class="rec-stars">★★★★★</div>
+          </div>
+        </div>
+
+        <div class="rec-card" data-aos>
+          <div class="rec-quote">"</div>
+          <p class="rec-text">I've mentored hundreds of developers, and Utkarsh stands out for his intellectual curiosity and growth mindset. He absorbs knowledge rapidly and immediately applies it to create real value.</p>
+          <div class="rec-author">
+            <div class="rec-avatar" style="background: linear-gradient(135deg, #43e97b, #38f9d7)">S</div>
+            <div>
+              <strong>Sneha Kapoor</strong>
+              <span>Senior Architect, Google</span>
+            </div>
+            <div class="rec-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── DREAMS ─────────────────────────────────────────────────── -->
+  <section class="section dreams-section" id="dreams">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Dreams &amp; Vision</span>
+        <h2 class="section-title">Where I'm Headed</h2>
+        <p class="section-sub">The future I'm building towards — one line of code at a time.</p>
+      </div>
+
+      <div class="dreams-grid">
+        <div class="dream-card main-dream" data-aos>
+          <div class="dream-icon">🌍</div>
+          <h3>Build for a Billion</h3>
+          <p>My ultimate dream is to build a product that positively impacts over a billion lives — solving real-world problems in education, healthcare, or climate through technology.</p>
+          <div class="dream-progress">
+            <span>Progress</span>
+            <div class="dp-bar"><div class="dp-fill" style="--w:15%"></div></div>
+            <span>15%</span>
+          </div>
+        </div>
+
+        <div class="dream-card" data-aos>
+          <div class="dream-icon">🤖</div>
+          <h3>AI for Good</h3>
+          <p>Launch an AI startup focused on democratizing access to quality education in underserved communities through personalized learning systems.</p>
+          <div class="dream-progress">
+            <span>Progress</span>
+            <div class="dp-bar"><div class="dp-fill" style="--w:30%"></div></div>
+            <span>30%</span>
+          </div>
+        </div>
+
+        <div class="dream-card" data-aos>
+          <div class="dream-icon">📚</div>
+          <h3>Author a Tech Book</h3>
+          <p>Write a definitive guide on modern software architecture that becomes a go-to resource for the next generation of engineers worldwide.</p>
+          <div class="dream-progress">
+            <span>Progress</span>
+            <div class="dp-bar"><div class="dp-fill" style="--w:45%"></div></div>
+            <span>45%</span>
+          </div>
+        </div>
+
+        <div class="dream-card" data-aos>
+          <div class="dream-icon">🎤</div>
+          <h3>Global Tech Speaker</h3>
+          <p>Speak at the world's top tech conferences — Google I/O, AWS re:Invent, and TED — sharing insights on the future of software development.</p>
+          <div class="dream-progress">
+            <span>Progress</span>
+            <div class="dp-bar"><div class="dp-fill" style="--w:60%"></div></div>
+            <span>60%</span>
+          </div>
+        </div>
+
+        <div class="dream-card" data-aos>
+          <div class="dream-icon">🏫</div>
+          <h3>Found a Tech School</h3>
+          <p>Establish a free coding bootcamp in my hometown to give underprivileged youth access to world-class tech education and career opportunities.</p>
+          <div class="dream-progress">
+            <span>Progress</span>
+            <div class="dp-bar"><div class="dp-fill" style="--w:10%"></div></div>
+            <span>10%</span>
+          </div>
+        </div>
+
+        <div class="dream-card" data-aos>
+          <div class="dream-icon">🌱</div>
+          <h3>Sustainable Tech</h3>
+          <p>Pioneer green software engineering practices and build carbon-neutral cloud infrastructure that sets a new industry standard for sustainability.</p>
+          <div class="dream-progress">
+            <span>Progress</span>
+            <div class="dp-bar"><div class="dp-fill" style="--w:25%"></div></div>
+            <span>25%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── HOBBIES ─────────────────────────────────────────────────── -->
+  <section class="section dark-section" id="hobbies">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Beyond Code</span>
+        <h2 class="section-title">Hobbies &amp; Passions</h2>
+        <p class="section-sub">Life outside the terminal — what fuels my creativity and keeps me grounded.</p>
+      </div>
+
+      <div class="hobbies-grid">
+        <div class="hobby-card" data-aos style="--accent:#6366f1">
+          <div class="hobby-visual">
+            <div class="hobby-emoji">📸</div>
+          </div>
+          <h3>Photography</h3>
+          <p>Capturing the world through a lens — from street photography in bustling cities to landscapes at golden hour. Photography teaches me to see beauty in the details.</p>
+          <div class="hobby-tags">
+            <span>Street</span><span>Landscape</span><span>Portrait</span>
+          </div>
+        </div>
+
+        <div class="hobby-card" data-aos style="--accent:#ec4899">
+          <div class="hobby-visual">
+            <div class="hobby-emoji">🎵</div>
+          </div>
+          <h3>Music Production</h3>
+          <p>Creating electronic music and lo-fi beats in my home studio. Music is my meditation — it's where logic meets emotion and code meets creativity.</p>
+          <div class="hobby-tags">
+            <span>Lo-fi</span><span>Electronic</span><span>Ambient</span>
+          </div>
+        </div>
+
+        <div class="hobby-card" data-aos style="--accent:#10b981">
+          <div class="hobby-visual">
+            <div class="hobby-emoji">🧗</div>
+          </div>
+          <h3>Rock Climbing</h3>
+          <p>Bouldering and sport climbing challenge both mind and body. Every route is a puzzle — just like debugging code, but with better views at the top.</p>
+          <div class="hobby-tags">
+            <span>Bouldering</span><span>Sport</span><span>Outdoor</span>
+          </div>
+        </div>
+
+        <div class="hobby-card" data-aos style="--accent:#f59e0b">
+          <div class="hobby-visual">
+            <div class="hobby-emoji">📖</div>
+          </div>
+          <h3>Reading</h3>
+          <p>Voracious reader across tech, philosophy, and science fiction. Currently exploring the intersection of consciousness and artificial intelligence.</p>
+          <div class="hobby-tags">
+            <span>Sci-Fi</span><span>Philosophy</span><span>Tech</span>
+          </div>
+        </div>
+
+        <div class="hobby-card" data-aos style="--accent:#3b82f6">
+          <div class="hobby-visual">
+            <div class="hobby-emoji">✈️</div>
+          </div>
+          <h3>Travel</h3>
+          <p>Exploring new cultures, cuisines, and perspectives. Visited 18 countries and counting. Travel is the best education — it rewires how you think.</p>
+          <div class="hobby-tags">
+            <span>18 Countries</span><span>Backpacking</span><span>Culture</span>
+          </div>
+        </div>
+
+        <div class="hobby-card" data-aos style="--accent:#8b5cf6">
+          <div class="hobby-visual">
+            <div class="hobby-emoji">🎮</div>
+          </div>
+          <h3>Game Dev</h3>
+          <p>Building indie games as a creative outlet. Currently developing a puzzle game that teaches programming concepts through gameplay mechanics.</p>
+          <div class="hobby-tags">
+            <span>Unity</span><span>Indie</span><span>Puzzle</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── BIOGRAPHY ──────────────────────────────────────────────── -->
+  <section class="section bio-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Personal Biography</span>
+        <h2 class="section-title">The Story Behind the Code</h2>
+      </div>
+
+      <div class="bio-layout">
+        <div class="bio-visual">
+          <div class="bio-card-stack">
+            <div class="bio-card bc1">
+              <span class="bc-emoji">🌟</span>
+              <span>Born to Build</span>
+            </div>
+            <div class="bio-card bc2">
+              <span class="bc-emoji">💡</span>
+              <span>Curious Mind</span>
+            </div>
+            <div class="bio-card bc3">
+              <span class="bc-emoji">❤️</span>
+              <span>Driven by Purpose</span>
+            </div>
+          </div>
+          <div class="bio-quote-block">
+            <blockquote>"Code is poetry. Every function tells a story, every system reflects a vision."</blockquote>
+            <cite>— Utkarsh</cite>
+          </div>
+        </div>
+
+        <div class="bio-text">
+          <p class="bio-para lead">
+            I grew up in a small town with big dreams and a second-hand computer that changed everything. 
+            At 12, I wrote my first program — a simple calculator in BASIC — and felt the magic of 
+            making a machine do exactly what I imagined. That spark never left.
+          </p>
+          <p class="bio-para">
+            Through school and college, I devoured everything about computers — from assembly language 
+            to web development, from algorithms to design patterns. I wasn't just learning to code; 
+            I was learning to think. Engineering school sharpened my problem-solving instincts, 
+            but it was the late-night side projects and open-source contributions that truly shaped me.
+          </p>
+          <p class="bio-para">
+            My career has taken me from scrappy startups to scaling platforms for millions of users. 
+            Each role taught me something irreplaceable — the startup hustle taught me resourcefulness, 
+            the scale-up phase taught me architecture, and leadership taught me that the best code 
+            is written by empowered teams.
+          </p>
+          <p class="bio-para">
+            Beyond the screen, I'm a son, a friend, a traveler, and a dreamer. I believe technology 
+            is the most powerful lever for human progress, and I wake up every day excited to pull it. 
+            My mission is simple: build things that matter, inspire others to do the same, and 
+            leave the world a little better than I found it.
+          </p>
+          <div class="bio-values">
+            <div class="value-chip">🔥 Passion</div>
+            <div class="value-chip">🎯 Focus</div>
+            <div class="value-chip">🤝 Integrity</div>
+            <div class="value-chip">🌱 Growth</div>
+            <div class="value-chip">💡 Innovation</div>
+            <div class="value-chip">❤️ Empathy</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ────────────────────────────────────────────────── -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="contact-text">
+          <span class="section-tag">Let's Connect</span>
+          <h2>Ready to Build Something Amazing?</h2>
+          <p>Whether it's a collaboration, opportunity, or just a great conversation about tech — my inbox is always open.</p>
+          <div class="contact-links">
+            <a href="mailto:utkarsh@example.com" class="contact-link">
+              <span class="cl-icon">✉</span>
+              utkarsh@example.com
+            </a>
+            <a href="#" class="contact-link">
+              <span class="cl-icon">in</span>
+              linkedin.com/in/utkarsh
+            </a>
+            <a href="#" class="contact-link">
+              <span class="cl-icon">gh</span>
+              github.com/utkarsh
+            </a>
+            <a href="#" class="contact-link">
+              <span class="cl-icon">tw</span>
+              @utkarsh_dev
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <form class="contact-form" onsubmit="handleSubmit(event)">
+            <div class="form-group">
+              <input type="text" placeholder="Your Name" required />
+            </div>
+            <div class="form-group">
+              <input type="email" placeholder="Your Email" required />
+            </div>
+            <div class="form-group">
+              <textarea placeholder="Your Message" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn-primary full-width">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─────────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo-dot"></span>
+          <span>Utkarsh</span>
+        </div>
+        <p class="footer-copy">© 2025 Utkarsh. Crafted with passion &amp; precision.</p>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#achievements">Achievements</a>
+          <a href="#dreams">Dreams</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
